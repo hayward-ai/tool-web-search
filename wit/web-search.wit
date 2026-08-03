@@ -1,0 +1,9 @@
+package hayward:web-search-tool@0.1.0;
+
+/// A single-capability bundle: run a web search and return the results. One
+/// export, so it includes `hayward:tool`'s `tool` world whole rather than
+/// naming its own — `include` brings both the import surface and the `call`
+/// export.
+world tool {
+    include hayward:tool/tool@0.1.0;
+}

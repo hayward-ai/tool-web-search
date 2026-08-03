@@ -1,0 +1,13 @@
+{
+  "name": "web-search",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "esbuild src/web-search.js --bundle --format=esm --platform=browser --external:wasi:* --external:hayward:* --outfile=dist/component.bundle.js && jco componentize dist/component.bundle.js --wit wit --world-name hayward:web-search-tool/tool -o dist/component.wasm"
+  },
+  "devDependencies": {
+    "@bytecodealliance/componentize-js": "^0.21.0",
+    "@bytecodealliance/jco": "^1.25.2",
+    "esbuild": "^0.27.2"
+  }
+}

@@ -1,0 +1,5 @@
+/node_modules
+/dist
+
+# Python test bytecode (tests/ drives hayward-mcp)
+__pycache__/
